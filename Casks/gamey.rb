@@ -1,6 +1,6 @@
 cask "gamey" do
-  version "1.0.3"
-  sha256 "06e3c4568593e9a52cb1ef339cc10952c9cda9c96dbadc3d5182232e83e68627"
+  version "1.0.4"
+  sha256 "b2dee4b778931e61ac7c3a8f3cccab2f1d4a8dbfa717f7c292a4605f1ffc7d76"
 
   url "https://github.com/DarkNebula0/gamey/releases/download/v#{version}/Gamey-#{version}.zip"
   name "Gamey"
