@@ -1,10 +1,10 @@
 cask "gamey" do
-  version "1.0.6"
-  sha256 "d6eb92a796b3323aba9459305620a9d9f1b7bbda047888f1cb3da4e3ed445758"
+  version "1.1.0"
+  sha256 "36be30d2e104d0aa7c00446f14582d9be7f3ac08cb31fb8b05b55bc517076dfa"
 
   url "https://github.com/DarkNebula0/gamey/releases/download/v#{version}/Gamey-#{version}.zip"
   name "Gamey"
-  desc "Plays Windows games with Wine bottles made from recipes"
+  desc "Plays Windows games in Wine, and Mac games, set up from recipes"
   homepage "https://github.com/DarkNebula0/gamey"
 
   depends_on arch: :arm64
